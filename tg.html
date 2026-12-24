@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Telegram 优质频道精选 · 阿锦AI</title><meta name="description" content="阿锦AI精选 Telegram 优质频道：AI、赚钱、科技、资源、影视、音乐。点卡片复制关键词，蚂蚁搜索一搜就有。">
+<style>
+@font-face{font-family:JinHand;src:url(https://conveybarn-dot.github.io/jinfonts/JinHandwriting.woff2) format('woff2');font-display:swap}
+:root{--ivory:#f7f2e7;--paper:#fffdf7;--ink:#101713;--pine:#0d3b31;--jade:#0e7c66;--gold:#b08a3c;--gold2:#d9bc7a;--muted:#6b7168;--line:#ddd2ba}
+*{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--pine);color:var(--ivory)}
+.progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--jade));z-index:99;width:0}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(247,242,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:JinHand;font-size:28px;color:var(--ink);text-decoration:none}.logo b{color:var(--jade);font-weight:400}
+nav .links{display:flex;gap:28px;font-size:13px;letter-spacing:.2em}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+.hero{position:relative;padding:7vh 5vw 4vh;overflow:hidden;text-align:center}
+.ring{position:absolute;border:1px solid rgba(176,138,60,.4);border-radius:50%;left:50%;top:-38vh;width:72vw;height:72vw;transform:translateX(-50%);animation:spin 90s linear infinite;pointer-events:none}
+.ring:after{content:"";position:absolute;inset:12%;border:1px dashed rgba(13,59,49,.3);border-radius:50%}
+@keyframes spin{to{transform:translateX(-50%) rotate(360deg)}}
+.kicker{letter-spacing:.5em;font-size:11px;color:var(--gold);margin-bottom:16px}
+h1{font-family:JinHand;font-weight:400;font-size:clamp(52px,8vw,104px);line-height:1.05}
+h1 .char{display:inline-block;opacity:0;transform:translateY(36px) rotate(3deg);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.sub{margin:18px auto 0;font-size:clamp(15px,1.8vw,18px);line-height:1.9;color:#2c352f;max-width:640px}
+.sub em{color:var(--gold);font-style:normal;font-weight:700}
+.bigsearch{max-width:680px;margin:30px auto 0;display:flex;align-items:center;gap:12px;background:var(--paper);border:1.5px solid var(--gold);border-radius:99px;padding:8px 8px 8px 26px;box-shadow:0 18px 44px rgba(13,59,49,.13);position:relative;z-index:2}
+.bigsearch input{flex:1;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:var(--ink);min-width:0}
+.bigsearch button{border:0;cursor:pointer;background:var(--pine);color:var(--ivory);font:inherit;font-size:15px;letter-spacing:.14em;padding:13px 30px;border-radius:99px;transition:.3s;white-space:nowrap}
+.bigsearch button:hover{background:var(--jade)}
+.hot{margin-top:20px;display:flex;gap:9px;flex-wrap:wrap;justify-content:center;align-items:center;position:relative;z-index:2}
+.hot span{font-size:12px;letter-spacing:.3em;color:var(--muted)}
+.chip{font:inherit;font-size:13px;padding:8px 17px;border:1px solid var(--line);background:var(--paper);border-radius:99px;cursor:pointer;transition:.25s;color:var(--ink)}
+.chip:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.marquee{overflow:hidden;background:var(--pine);color:var(--ivory);padding:12px 0;white-space:nowrap;margin-top:5vh}
+.marquee div{display:inline-block;animation:mq 26s linear infinite;font-family:JinHand;font-size:22px;letter-spacing:.14em}
+.marquee span{margin:0 28px}.marquee i{color:var(--gold2);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:6vh 5vw 2vh;max-width:1240px;margin:0 auto}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:26px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.sec-head .no{font-family:JinHand;font-size:30px;color:var(--gold)}
+.sec-head h2{font-size:clamp(28px,4vw,42px);font-weight:600;letter-spacing:.04em}
+.sec-head p{color:var(--muted);font-size:14px}
+.mine{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px 24px 20px;display:flex;flex-direction:column;position:relative;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .35s,box-shadow .35s,border-color .35s;cursor:pointer;text-align:left;font:inherit;width:100%}
+.card:after{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(217,188,122,.25),transparent 45%);opacity:0;transition:.35s;pointer-events:none}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(16,23,19,.13);border-color:var(--gold)}
+.card:hover:after{opacity:1}
+.card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.ico{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--pine),var(--jade));color:var(--gold2);display:grid;place-items:center;font-family:JinHand;font-size:22px}
+.badge{font-size:11px;letter-spacing:.18em;color:var(--gold);border:1px solid var(--gold);padding:3px 11px;border-radius:99px}
+.badge.hotb{background:#c0392b;border-color:#c0392b;color:#fff}
+.card h3{font-size:20px;margin-bottom:8px;letter-spacing:.02em}
+.card p{line-height:1.75;color:#46514a;flex:1;font-size:14px}
+.card .go{margin-top:16px;color:var(--pine);font-weight:700;font-size:13.5px;letter-spacing:.06em}
+.card .go i{color:var(--gold);font-style:normal}
+.card.dark{background:var(--pine);color:var(--ivory);border-color:var(--pine)}
+.card.dark p{color:#c9d6cf}.card.dark .go{color:#fff}.card.dark .ico{background:rgba(217,188,122,.16)}
+.tabs{position:sticky;top:63px;z-index:40;display:flex;gap:9px;flex-wrap:wrap;padding:14px 0;background:rgba(247,242,231,.94);backdrop-filter:blur(8px)}
+.tab{font:inherit;font-size:14.5px;letter-spacing:.1em;padding:10px 24px;border:1px solid var(--line);background:var(--paper);border-radius:99px;cursor:pointer;color:var(--ink);transition:.25s}
+.tab:hover{border-color:var(--gold)}
+.tab.on{background:var(--pine);color:var(--ivory);border-color:var(--pine)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:14px;padding-bottom:4vh}
+.empty{display:none;padding:50px 0;text-align:center;color:var(--muted);line-height:2.2;letter-spacing:.1em}
+.cta{background:var(--pine);color:var(--ivory);margin:3vh 2vw 4vh;padding:8vh 5vw;position:relative;border-radius:16px;overflow:hidden;text-align:center}
+.cta:before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,188,122,.35);border-radius:10px;pointer-events:none}
+.cta h2{font-family:JinHand;font-weight:400;font-size:clamp(40px,6vw,76px);line-height:1.15}
+.cta h2 em{color:var(--gold2);font-style:normal}
+.cta p{margin:18px auto 0;line-height:1.95;color:#c9d6cf;max-width:560px;font-size:15px}
+.btn{display:inline-block;margin-top:30px;padding:16px 42px;border-radius:99px;background:var(--gold);color:#fff;text-decoration:none;font-size:15px;letter-spacing:.2em;transition:.3s;position:relative;z-index:2}
+.btn:hover{background:var(--gold2);color:var(--pine);transform:translateY(-3px)}
+footer{padding:30px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:12px;letter-spacing:.2em}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,80px);background:var(--pine);color:var(--ivory);padding:14px 28px;border-radius:99px;font-size:14px;letter-spacing:.06em;z-index:100;transition:.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 20px 44px rgba(0,0,0,.25);opacity:0;pointer-events:none;max-width:90vw;text-align:center}
+#toast.show{transform:translate(-50%,0);opacity:1}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){
+ nav{padding:12px 5vw}.logo{font-size:24px}nav .links{display:none}
+ .hero{padding:6vh 6vw 3vh}.ring{width:130vw;height:130vw}
+ section{padding:5vh 5vw 1vh}.mine{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}
+ .card{padding:18px 16px 15px}.card h3{font-size:16.5px}.card p{font-size:12.5px;line-height:1.65}
+ .ico{width:34px;height:34px;font-size:18px;border-radius:10px}
+ .tabs{top:57px;flex-wrap:nowrap;overflow-x:auto;padding:12px 0;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+ .tab{white-space:nowrap;padding:9px 20px}
+ .bigsearch{padding-left:20px}.bigsearch button{padding:12px 22px}
+ .cta{margin:3vh 0 0;border-radius:0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div class="progress"></div>
+<nav><a class="logo" href="index.html">阿锦<b>AI</b></a><div class="links"><a href="index.html">官网</a><a href="#mine">我的频道</a><a href="#pick">精选</a><a href="https://cf-faka.conveybarn.workers.dev/" target="_blank" rel="noopener">订阅服务站 ↗</a></div></nav>
+
+<header class="hero"><div class="ring"></div>
+<p class="kicker">TELEGRAM · CURATED</p>
+<h1 id="title">优质频道精选</h1>
+<p class="sub">好频道不好找，我替你分好类了。<em>点卡片，关键词自动复制</em>，进蚂蚁搜索粘贴，一搜就有。</p>
+<form class="bigsearch" id="bigform"><input id="q" type="search" placeholder="想找什么？AI / 赚钱 / 影视 / 音乐…" autocomplete="off"><button type="submit">搜一下</button></form>
+<div class="hot"><span>都在搜</span></div>
+</header>
+
+<div class="marquee"><div id="mq"></div></div>
+
+<section id="mine">
+<div class="sec-head reveal"><span class="no">壹</span><h2>我的频道</h2><p>亲自运营，更新稳定</p></div>
+<div class="mine">
+<a class="card dark reveal" href="https://t.me/ajinai" target="_blank" rel="noopener"><span class="top"><span class="ico">订</span><span class="badge">置顶</span></span><h3>阿锦 AI 订阅服务站</h3><p>ChatGPT、Claude、Gemini 上新补货优惠第一时间发。正价稳定，低价精选。</p><span class="go">进入频道 <i>↗</i></span></a>
+<a class="card reveal" href="https://t.me/zhuanqianjiayo" target="_blank" rel="noopener"><span class="top"><span class="ico">赚</span><span class="badge">置顶</span></span><h3>副业赚钱情报网</h3><p>拉新、副业、AI 赚钱、海外机会。每条带链接步骤算账，能实操才发。</p><span class="go">进入频道 <i>↗</i></span></a>
+<a class="card reveal" href="https://t.me/qiangshiwenhuaxuexi" target="_blank" rel="noopener"><span class="top"><span class="ico">玄</span><span class="badge">置顶</span></span><h3>玄学八字铁口直断</h3><p>命局、风水、面相、生肖。国内平台不敢说的，这里直说。</p><span class="go">进入频道 <i>↗</i></span></a>
+</div>
+</section>
+
+<section id="pick">
+<div class="sec-head reveal"><span class="no">贰</span><h2>分类精选</h2><p>点开即搜，不用自己想关键词</p></div>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="cards"></div>
+<p class="empty" id="empty">没找到这一类，换个词试试，<br>或者直接去蚂蚁搜索里搜。</p>
+</section>
+
+<div class="cta reveal">
+<h2>找不到的频道，<em>一搜就有。</em></h2>
+<p>蚂蚁搜索是 Telegram 必备搜索引擎：群组、频道、视频、音乐，输入关键词直接找。</p>
+<a class="btn" href="https://t.me/myss?start=ref_OTI4NjM2ODA5NQ" target="_blank" rel="noopener">打开蚂蚁搜索 ↗</a>
+</div>
+
+<footer><span>阿锦AI · 优质频道精选</span><span><a href="index.html" style="color:inherit">回官网</a> · <a href="https://t.me/ajinai" target="_blank" rel="noopener" style="color:inherit">订阅服务站频道</a></span></footer>
+<div id="toast"></div>
+
+<script>
+var REF='https://t.me/myss?start=ref_OTI4NjM2ODA5NQ';
+var DATA=[
+ {cat:'AI',ico:'智',kw:'AI资讯',t:'AI 资讯快讯',d:'模型发布、产品更新、行业大事，第一时间推送。',hot:1},
+ {cat:'AI',ico:'聊',kw:'ChatGPT',t:'ChatGPT 玩法',d:'提示词、插件、新功能实测，直接抄作业。',hot:1},
+ {cat:'AI',ico:'克',kw:'Claude',t:'Claude 交流',d:'编程实战、额度订阅情报，重度用户聚集地。'},
+ {cat:'AI',ico:'画',kw:'AI绘画',t:'AI 绘画与视频',d:'生图生视频提示词和成品，灵感参数一起给。'},
+ {cat:'赚钱',ico:'副',kw:'副业赚钱',t:'副业赚钱',d:'能落地的项目和拉新活动，先看算账再干。',hot:1},
+ {cat:'赚钱',ico:'海',kw:'跨境电商',t:'跨境与出海',d:'跨境电商、海外平台、独立站，赚美元的路子。'},
+ {cat:'赚钱',ico:'币',kw:'虚拟货币',t:'币圈行情',d:'行情播报、链上动态、空投情报，只看信息。'},
+ {cat:'赚钱',ico:'毛',kw:'羊毛优惠',t:'羊毛与优惠',d:'科技羊毛、订阅优惠、云服务赠金，省钱就是赚。'},
+ {cat:'科技',ico:'讯',kw:'科技新闻',t:'科技头条',d:'大厂、芯片、手机、互联网大事，刷一遍就够。'},
+ {cat:'科技',ico:'源',kw:'开源项目',t:'开源精选',d:'GitHub 热门项目、免费工具，程序员收藏夹。',hot:1},
+ {cat:'科技',ico:'数',kw:'数码',t:'数码评测',d:'手机电脑耳机评测对比，买之前先看这里。'},
+ {cat:'资源',ico:'具',kw:'软件工具',t:'软件与工具',d:'效率工具、办公神器、浏览器插件，提升十倍。'},
+ {cat:'资源',ico:'书',kw:'电子书',t:'电子书与学习',d:'好书推荐、课程资料、学习方法，长期主义。'},
+ {cat:'资源',ico:'图',kw:'壁纸头像',t:'壁纸与头像',d:'高清壁纸、头像、表情包，换个心情不花钱。'},
+ {cat:'资源',ico:'英',kw:'英语学习',t:'英语与出海技能',d:'英语口语、海外求职、远程工作，打开新世界。'},
+ {cat:'影视',ico:'影',kw:'影视资讯',t:'影视资讯',d:'新片上映、剧集动态、票房口碑，不错过好片。',hot:1},
+ {cat:'影视',ico:'评',kw:'影评',t:'影评与片单',d:'深度影评、高分片单，片荒时来这里挑。'},
+ {cat:'影视',ico:'剧',kw:'电视剧',t:'剧集讨论',d:'热播剧讨论、追剧日历、完结推荐。'},
+ {cat:'音乐',ico:'歌',kw:'音乐分享',t:'音乐分享',d:'新歌老歌歌单推送，通勤不用自己找歌。',hot:1},
+ {cat:'音乐',ico:'损',kw:'无损音乐',t:'无损音源',d:'无损格式、现场录音，耳朵挑的人来这里。'},
+ {cat:'音乐',ico:'乐',kw:'AI音乐',t:'AI 音乐',d:'AI 做歌成品和玩法，Suno 实测交流。'}
+];
+var cats=['全部','AI','赚钱','科技','资源','影视','音乐'],cur='全部';
+var tabs=document.getElementById('tabs'),cards=document.getElementById('cards'),empty=document.getElementById('empty'),q=document.getElementById('q'),toast=document.getElementById('toast');
+function showToast(s){toast.textContent=s;toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},2600)}
+function goSearch(kw){
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(kw).catch(function(){})}
+ showToast('关键词「'+kw+'」已复制，进蚂蚁搜索粘贴即可');
+ window.open(REF,'_blank','noopener');
+}
+cats.forEach(function(c){var b=document.createElement('button');b.className='tab'+(c===cur?' on':'');b.textContent=c;b.onclick=function(){cur=c;[].forEach.call(tabs.children,function(x){x.classList.toggle('on',x.textContent===c)});render()};tabs.appendChild(b)});
+function render(){
+ var s=q.value.trim().toLowerCase(),n=0;cards.textContent='';
+ DATA.forEach(function(x){
+  if(cur!=='全部'&&x.cat!==cur)return;
+  if(s&&(x.cat+x.kw+x.t+x.d).toLowerCase().indexOf(s)<0)return;
+  n++;
+  var a=document.createElement('button');a.className='card';
+  var top=document.createElement('span');top.className='top';
+  var ico=document.createElement('span');ico.className='ico';ico.textContent=x.ico;top.appendChild(ico);
+  var bd=document.createElement('span');bd.className='badge'+(x.hot?' hotb':'');bd.textContent=x.hot?'热门':x.cat;top.appendChild(bd);
+  var h=document.createElement('h3');h.textContent=x.t;
+  var p=document.createElement('p');p.textContent=x.d;
+  var go=document.createElement('span');go.className='go';go.textContent='搜「'+x.kw+'」去找 ↗';
+  a.appendChild(top);a.appendChild(h);a.appendChild(p);a.appendChild(go);
+  a.onclick=function(){goSearch(x.kw)};
+  cards.appendChild(a);
+ });
+ empty.style.display=n?'none':'block';
+ bindSpot();
+}
+q.addEventListener('input',render);render();
+document.getElementById('bigform').addEventListener('submit',function(e){e.preventDefault();var s=q.value.trim();if(s)goSearch(s);else q.focus()});
+/* hot chips */
+var hotBox=document.querySelector('.hot');
+['AI资讯','副业赚钱','ChatGPT','影视资讯','音乐分享','开源项目'].forEach(function(w){
+ var b=document.createElement('button');b.className='chip';b.textContent=w;b.onclick=function(){goSearch(w)};hotBox.appendChild(b);
+});
+/* title chars */
+var h=document.getElementById('title'),txt=h.textContent;h.textContent='';
+txt.split('').forEach(function(ch,i){var s=document.createElement('span');s.className='char';s.textContent=ch;s.style.animationDelay=(i*0.08)+'s';h.appendChild(s)});
+/* marquee */
+var words=['AI资讯','副业赚钱','科技头条','资源工具','影视片单','音乐分享','开源精选','跨境出海'];
+var half=words.map(function(w){return '<span>'+w+' <i>·</i></span>'}).join('');
+document.getElementById('mq').innerHTML=half+half;
+/* progress + reveal + spotlight */
+addEventListener('scroll',function(){var d=document.documentElement;document.querySelector('.progress').style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+'%'},{passive:true});
+function bindSpot(){document.querySelectorAll('.card').forEach(function(c){c.onpointermove=function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}})}
+bindSpot();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script></body></html>
