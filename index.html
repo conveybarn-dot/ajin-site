@@ -72,6 +72,23 @@ section{padding:15vh 5vw;position:relative}
 footer{padding:36px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:12px;letter-spacing:.24em}
 .reveal{opacity:0;transform:translateY(42px);transition:opacity 1s,transform 1s}
 .reveal.in{opacity:1;transform:none}
+
+/* Godly/Land-book/Aceternity inspired */
+.progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--jade));z-index:99;width:0}
+.hero h1 .char{display:inline-block;opacity:0;transform:translateY(60px) rotate(4deg);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:var(--pine);color:var(--ivory);padding:18px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 28s linear infinite;font-family:JinHand;font-size:28px;letter-spacing:.14em}
+.marquee span{margin:0 34px}.marquee i{color:var(--gold2);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.card{overflow:hidden}.card:after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(217,188,122,.22),transparent 45%);opacity:0;transition:.4s;pointer-events:none}
+.card:hover:after{opacity:1}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.bento article{background:var(--paper);border:1px solid var(--line);padding:34px;border-radius:3px}
+.bento article:first-child{grid-column:span 2;background:var(--pine);color:var(--ivory)}
+.bento h3{font-family:JinHand;font-size:42px;font-weight:400;margin-bottom:12px}.bento p{line-height:1.9;color:inherit;opacity:.82}
+.beam{position:absolute;left:5vw;top:0;bottom:0;width:1px;background:linear-gradient(var(--gold),transparent)}
+@media(max-width:760px){.bento{grid-template-columns:1fr}.bento article:first-child{grid-column:span 1}.marquee div{font-size:22px}}
 @media(max-width:760px){
  nav{padding:16px 5vw}.logo{font-size:26px}nav .links{display:none}
  .hero{padding:13vh 6vw 6vh}.portrait{width:118vw;right:-46vw;bottom:8vh;height:72svh;opacity:.42}
@@ -85,7 +102,7 @@ footer{padding:36px 5vw;display:flex;justify-content:space-between;flex-wrap:wra
  .cgrid{grid-template-columns:1fr}.qr{width:150px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body>
+</style></head><body><div class="progress"></div>
 <div id="glow"></div>
 <nav><a class="logo" href="#top">阿锦<b>AI</b></a><div class="links"><a href="#works">产品</a><a href="#biz">版图</a><a href="#contact">合作</a><a href="https://t.me/zhuanqianjiayo" target="_blank" rel="noopener">情报频道 ↗</a></div></nav>
 
@@ -112,7 +129,7 @@ footer{padding:36px 5vw;display:flex;justify-content:space-between;flex-wrap:wra
 
 <div class="index-strip"><span><b>I</b>写给</span><span><b>II</b>锦字库</span><span><b>III</b>阿锦电视台</span><span><b>IV</b>全球发行</span><span><b>V</b>智能体系统</span><span><b>VI</b>情报频道</span></div>
 
-<section id="works"><div class="sec-head reveal"><span class="no">L2</span><h2>做出来的东西</h2><p>不一次全给你。横向拖动，一件一件看，每件都能点进去验真身。</p></div>
+<div class="marquee"><div><span>智能体基础设施</span><i>✦</i><span>企业AI转型</span><i>✦</i><span>全球发行</span><i>✦</i><span>开源生态</span><i>✦</i><span>独立产品</span><i>✦</i><span>数字资产</span><i>✦</i><span>AI音乐厂牌</span><i>✦</i><span>情报媒体</span><i>✦</i><span>智能体基础设施</span><i>✦</i><span>企业AI转型</span><i>✦</i><span>全球发行</span><i>✦</i><span>开源生态</span><i>✦</i><span>独立产品</span><i>✦</i><span>数字资产</span><i>✦</i><span>AI音乐厂牌</span><i>✦</i><span>情报媒体</span><i>✦</i></div></div><section id="works"><div class="sec-head reveal"><span class="no">L2</span><h2>做出来的东西</h2><p>不一次全给你。横向拖动，一件一件看，每件都能点进去验真身。</p></div>
 <div class="rail">
 <article class="card dark reveal"><span class="tag">APP · 海内外上架</span><h3>写给</h3><p>有些话，值得写成一封信。独立开发、全流程交付，海内外各大应用商店上架运营中。</p><a href="https://xiegei.cn" target="_blank" rel="noopener">xiegei.cn ↗</a></article>
 <article class="card reveal"><span class="tag">开源 · 104 款</span><h3>锦字库</h3><p>免费商用开源字体库，在线预览、接入代码、子集瘦身。给 AI 开发者准备的字体军火库，本站大字就用的自家字体。</p><a href="https://conveybarn-dot.github.io/jinfonts/" target="_blank" rel="noopener">打开锦字库 ↗</a></article>
@@ -120,7 +137,7 @@ footer{padding:36px 5vw;display:flex;justify-content:space-between;flex-wrap:wra
 <article class="card reveal"><span class="tag">小游戏 · 全球发行</span><h3>谁让仓鼠超车的</h3><p>3D 无尽跑酷。英文版已在 itch.io 上线，海外平台与微信小游戏同步推进。</p><a href="https://wenzhou-games.itch.io/who-let-the-hamster-overtake" target="_blank" rel="noopener">itch.io 试玩 ↗</a></article>
 <article class="card reveal"><span class="tag">频道 · 每天更新</span><h3>副业赚钱情报网</h3><p>拉新、副业、AI 赚钱、科技羊毛、海外机会。链接、步骤、算账、风险，缺一不发。点开直接进电报频道。</p><a href="https://t.me/zhuanqianjiayo" target="_blank" rel="noopener">t.me/zhuanqianjiayo ↗</a></article>
 <article class="card reveal"><span class="tag">开源仓库</span><h3>GitHub</h3><p>字体库、电视台、热点雷达……做出来的东西都在这儿，代码说话。</p><a href="https://github.com/conveybarn-dot" target="_blank" rel="noopener">github.com/conveybarn-dot ↗</a></article>
-</div></section>
+</div><div class="bento reveal"><article><h3>一个人的军团</h3><p>雷达巡检、频道运营、内容生产、产品交付——智能体 24 小时不停工，人只做判断和成交。</p></article><article><h3>104 款字体</h3><p>免费商用，开发者直接接入。</p></article><article><h3>海内外上架</h3><p>APP、小游戏、开源项目多线发行。</p></article></div></section>
 
 <section id="biz"><div class="sec-head reveal"><span class="no">L3</span><h2>业务版图</h2><p>十二条线，点开看细节。筹备中的，藏在最后。</p></div>
 <div class="biz">
@@ -179,4 +196,8 @@ document.querySelectorAll('.magnetic').forEach(b=>{b.addEventListener('mousemove
  b.style.translate=`${(e.clientX-r.left-r.width/2)*.16}px ${(e.clientY-r.top-r.height/2)*.26}px`;});
  b.addEventListener('mouseleave',()=>b.style.translate='');});}
 addEventListener('scroll',()=>{portrait.style.translate=`0 ${scrollY*.1}px`},{passive:true});
+
+document.querySelector('h1').innerHTML=[...document.querySelector('h1').textContent].map((c,i)=>`<span class="char" style="animation-delay:${i*.12}s">${c}</span>`).join('');
+addEventListener('scroll',()=>{document.querySelector('.progress').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 </script></body></html>
